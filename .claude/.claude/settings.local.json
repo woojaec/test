@@ -1,0 +1,8 @@
+{
+  "outputStyle": "my-style",
+  "permissions": {
+    "allow": [
+      "Skill(update-config)"
+    ]
+  }
+}
